@@ -46,13 +46,13 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
             onClick={(e) => e.stopPropagation()}
           >
             {/* Ambient background glow */}
-            <div className="pointer-events-none absolute -right-24 -top-24 h-48 w-48 rounded-full bg-[#F27A1A]/15 blur-3xl" />
-            <div className="pointer-events-none absolute -bottom-24 -left-24 h-48 w-48 rounded-full bg-[#F27A1A]/10 blur-3xl" />
+            <div className="pointer-events-none absolute -right-24 -top-24 h-48 w-48 rounded-full bg-[#22D3EE]/15 blur-3xl" />
+            <div className="pointer-events-none absolute -bottom-24 -left-24 h-48 w-48 rounded-full bg-[#7C3AED]/10 blur-3xl" />
 
             {/* Header with Close Button */}
             <div className="flex items-start justify-between gap-4">
               <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#F27A1A]/30 bg-[#F27A1A]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#F27A1A]">
+                <div className="inline-flex items-center gap-2 rounded-full border border-[#22D3EE]/30 bg-[#22D3EE]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#22D3EE]">
                   <Sparkles className="h-3.5 w-3.5" />
                   Atendimento Direto
                 </div>
@@ -70,7 +70,7 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                 id="close-contact-modal-btn"
                 onClick={onClose}
                 aria-label="Fechar modal"
-                className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-white/70 transition-colors hover:border-[#F27A1A] hover:bg-[#F27A1A]/10 hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-white/70 transition-colors hover:border-[#22D3EE] hover:bg-[#22D3EE]/10 hover:text-white"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -84,16 +84,16 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                 href={DEVELOPERS.lucas.directUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F27A1A] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#F27A1A]/5"
+                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#22D3EE] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#22D3EE]/5"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F27A1A]/10 text-[#F27A1A] border border-[#F27A1A]/30">
+                  <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#22D3EE]/10 text-[#22D3EE] border border-[#22D3EE]/30">
                     <MessageCircle className="h-6 w-6 transition-transform group-hover:scale-110" />
                     <span className="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-[#161616] bg-emerald-500" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-semibold text-white group-hover:text-[#F27A1A] transition-colors">
+                      <span className="font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
                         Falar com Lucas
                       </span>
                       <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-medium text-white/80">
@@ -105,7 +105,7 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                     </p>
                   </div>
                 </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#F27A1A] group-hover:text-white">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#22D3EE] group-hover:text-white">
                   <ArrowUpRight className="h-4 w-4" />
                 </div>
               </a>
@@ -116,16 +116,16 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                 href={DEVELOPERS.eric.directUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F27A1A] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#F27A1A]/5"
+                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#22D3EE] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#22D3EE]/5"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F27A1A]/10 text-[#F27A1A] border border-[#F27A1A]/30">
+                  <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#22D3EE]/10 text-[#22D3EE] border border-[#22D3EE]/30">
                     <MessageCircle className="h-6 w-6 transition-transform group-hover:scale-110" />
                     <span className="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-[#161616] bg-emerald-500" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-semibold text-white group-hover:text-[#F27A1A] transition-colors">
+                      <span className="font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
                         Falar com Eric
                       </span>
                       <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-medium text-white/80">
@@ -137,25 +137,57 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                     </p>
                   </div>
                 </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#F27A1A] group-hover:text-white">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#22D3EE] group-hover:text-white">
                   <ArrowUpRight className="h-4 w-4" />
                 </div>
               </a>
 
-              {/* Option 3: Download Document */}
+              {/* Option 3: Guilherme */}
+              <a
+                id="contact-guilherme-card"
+                href={DEVELOPERS.guilherme.directUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#22D3EE] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#22D3EE]/5"
+              >
+                <div className="flex items-center gap-3.5">
+                  <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#22D3EE]/10 text-[#22D3EE] border border-[#22D3EE]/30">
+                    <MessageCircle className="h-6 w-6 transition-transform group-hover:scale-110" />
+                    <span className="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-[#161616] bg-emerald-500" />
+                  </div>
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <span className="font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
+                        Falar com Guilherme
+                      </span>
+                      <span className="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-medium text-white/80">
+                        {DEVELOPERS.guilherme.instagram}
+                      </span>
+                    </div>
+                    <p className="text-xs text-white/60 mt-0.5">
+                      {DEVELOPERS.guilherme.role}
+                    </p>
+                  </div>
+                </div>
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#22D3EE] group-hover:text-white">
+                  <ArrowUpRight className="h-4 w-4" />
+                </div>
+              </a>
+
+              {/* Option 4: Download Document */}
               <a
                 id="download-services-doc-card"
                 href="/orcamento-lb-ew.pdf"
                 download="orcamento-lb-ew.pdf"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#F27A1A] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#F27A1A]/5"
+                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#161616] p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#7C3AED] hover:bg-[#1a1a1a] hover:shadow-lg hover:shadow-[#7C3AED]/5"
               >
                 <div className="flex items-center gap-3.5">
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/[0.04] text-white/80 border border-white/10 group-hover:border-[#F27A1A]/50 group-hover:text-[#F27A1A]">
+                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/[0.04] text-white/80 border border-white/10 group-hover:border-[#7C3AED]/50 group-hover:text-[#7C3AED]">
                     <FileText className="h-6 w-6 transition-transform group-hover:scale-110" />
                   </div>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-semibold text-white group-hover:text-[#F27A1A] transition-colors">
+                      <span className="font-semibold text-white group-hover:text-[#7C3AED] transition-colors">
                         Baixar Documento de Serviços
                       </span>
                       <span className="rounded-md bg-emerald-500/10 border border-emerald-500/30 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-400">
@@ -167,7 +199,7 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
                     </p>
                   </div>
                 </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#F27A1A] group-hover:text-white">
+                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-white/10 text-white/80 transition-colors group-hover:bg-[#7C3AED] group-hover:text-white">
                   <Download className="h-4 w-4" />
                 </div>
               </a>
@@ -175,7 +207,7 @@ export default function ContactModal({ isOpen, onClose, initialContext = null })
 
             {/* Micro guarantee footer */}
             <div className="mt-6 flex items-center justify-center gap-2 rounded-xl bg-white/[0.04] p-3 text-center text-xs text-white/70 border border-white/10">
-              <CheckCircle2 className="h-4 w-4 text-[#F27A1A] shrink-0" />
+              <CheckCircle2 className="h-4 w-4 text-[#22D3EE] shrink-0" />
               <span>Atendimento personalizado e sem intermediários em Nerópolis, GO.</span>
             </div>
           </motion.div>
