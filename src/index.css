@@ -42,11 +42,11 @@
 
 /* Elegant Dark utility glow effects */
 .glow-primary {
-  box-shadow: 0 0 40px -5px rgba(242, 122, 26, 0.2);
+  box-shadow: 0 0 40px -5px rgba(124, 58, 237, 0.2);
 }
 
 .glow-primary-lg {
-  box-shadow: 0 0 70px -10px rgba(242, 122, 26, 0.3);
+  box-shadow: 0 0 70px -10px rgba(124, 58, 237, 0.3);
 }
 
 .glass-nav {
