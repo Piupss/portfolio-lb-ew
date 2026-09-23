@@ -10,7 +10,6 @@ import About from './components/About.jsx';
 import CallToAction from './components/CallToAction.jsx';
 import Footer from './components/Footer.jsx';
 import ContactModal from './components/ContactModal.jsx';
-import { MessageCircle } from 'lucide-react';
 
 export default function App() {
   const [isContactOpen, setIsContactOpen] = useState(false);
@@ -60,18 +59,7 @@ export default function App() {
       {/* 10. Footer */}
       <Footer onOpenContact={handleOpenContact} />
 
-      {/* 11. Floating Quick Action Button */}
-      <button
-        id="floating-quick-contact-btn"
-        onClick={() => handleOpenContact('Botão Flutuante')}
-        aria-label="Abrir opções de contato"
-        className="fixed bottom-6 right-6 z-30 flex h-13 w-13 sm:h-14 sm:w-14 items-center justify-center rounded-full bg-[#F27A1A] text-white shadow-2xl shadow-[#F27A1A]/50 transition-all duration-300 hover:scale-110 hover:bg-[#D96811] active:scale-95 group"
-      >
-        <MessageCircle className="h-6 w-6 transition-transform group-hover:rotate-12" />
-        <span className="sr-only">Falar com Desenvolvedores</span>
-      </button>
-
-      {/* 12. Central Contact Modal */}
+      {/* 11. Central Contact Modal */}
       <ContactModal
         isOpen={isContactOpen}
         onClose={handleCloseContact}

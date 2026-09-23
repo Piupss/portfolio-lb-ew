@@ -17,6 +17,15 @@ export const DEVELOPERS = {
     directUrl: "https://ig.me/m/eric.oliveira09",
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
     bio: "Especialista em engenharia de software, automações inteligentes, integrações de APIs e implantação de sistemas sob medida para otimização de negócios."
+  },
+  guilherme: {
+    name: "Guilherme",
+    role: "Desenvolvedor & Especialista em Implantação de Sistemas",
+    instagram: "@guilherme",
+    instagramUrl: "https://instagram.com/guilherme",
+    directUrl: "https://ig.me/m/guilherme",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+    bio: "Especialista em desenvolvimento web e soluções digitais sob medida para empresas e profissionais."
   }
 };
 
@@ -26,12 +35,13 @@ export const SERVICES = [
     title: "Landing Page",
     tag: "Popular",
     iconName: "Flame",
-    shortDesc: "Página única de altíssima conversão desenhada para transformar visitantes em clientes imediatos.",
+    shortDesc: "Uma página simples e direta, feita pra fazer quem clicar no seu anúncio virar cliente na hora — sem enrolação.",
+    idealFor: "Quem está começando ou quer divulgar um serviço específico de forma rápida e barata",
     features: [
-      "Design focado em conversão direta para WhatsApp",
-      "Carregamento ultra-rápido em smartphones",
-      "Otimizado para anúncios (Google Ads e Meta Ads)",
-      "Formulários e rastreamento de cliques integrados"
+      "Botão de WhatsApp em destaque, sem distrações",
+      "Abre rápido até em celular com internet fraca",
+      "Feita pra funcionar bem com anúncios pagos",
+      "Você recebe o contato de quem se interessou"
     ]
   },
   {
@@ -39,12 +49,13 @@ export const SERVICES = [
     title: "Site Institucional",
     tag: "Essencial",
     iconName: "Globe",
-    shortDesc: "Presença digital completa e imponente para consolidar a autoridade e confiança do seu negócio.",
+    shortDesc: "Um site completo que mostra quem você é, o que você faz e por que confiar no seu negócio.",
+    idealFor: "Empresas e profissionais que já têm uma rotina estável e querem passar mais credibilidade",
     features: [
-      "Apresentação completa de serviços e equipe",
-      "Seção de depoimentos e galeria de fotos",
-      "Localização integrada com Google Maps",
-      "Estrutura otimizada para buscas no Google (SEO)"
+      "Apresenta seus serviços e sua equipe com clareza",
+      "Espaço para depoimentos e fotos de trabalhos feitos",
+      "Localização no mapa pra cliente chegar fácil",
+      "Preparado pra aparecer nas buscas do Google"
     ]
   },
   {
@@ -52,12 +63,13 @@ export const SERVICES = [
     title: "Site com Blog",
     tag: "Autoridade",
     iconName: "BookOpen",
-    shortDesc: "Portal de conteúdo para posicionar sua marca no topo do Google e educar seus futuros clientes.",
+    shortDesc: "Além do site, um espaço pra publicar textos que ensinam algo e fazem o Google te encontrar sozinho.",
+    idealFor: "Quem quer ser visto como referência no assunto e atrair clientes sem precisar sempre anunciar",
     features: [
-      "Painel intuitivo para publicação de artigos",
-      "Categorias, busca interna e leitura dinâmica",
-      "Estratégia de SEO para atração orgânica",
-      "Compartilhamento simplificado em redes sociais"
+      "Você mesmo publica textos novos, sem complicação",
+      "Categorias e busca pra achar conteúdo fácil",
+      "Escrito pensando pra aparecer no Google com o tempo",
+      "Botão pronto pra compartilhar nas redes sociais"
     ]
   },
   {
@@ -65,12 +77,13 @@ export const SERVICES = [
     title: "Site com Área Restrita",
     tag: "Premium",
     iconName: "Lock",
-    shortDesc: "Plataforma segura com autenticação para membros, clientes ou equipe interna acessarem conteúdos exclusivos.",
+    shortDesc: "Um espaço só para quem tem login e senha — ideal pra dar acesso a conteúdo exclusivo ou de pagantes.",
+    idealFor: "Quem vende cursos, dá acesso a clientes fixos ou precisa de uma área interna só pra equipe",
     features: [
-      "Login seguro e controle de permissões",
-      "Área de membros para cursos ou downloads",
-      "Painel de controle com gestão de usuários",
-      "Proteção e criptografia de dados sensíveis"
+      "Login com senha, cada pessoa vê só o que pode",
+      "Área pra liberar cursos, arquivos ou materiais",
+      "Painel pra você controlar quem tem acesso",
+      "Dados protegidos com segurança de verdade"
     ]
   },
   {
@@ -78,12 +91,13 @@ export const SERVICES = [
     title: "Site com Produtos",
     tag: "Comércio",
     iconName: "ShoppingBag",
-    shortDesc: "Catálogo digital interativo ou vitrine virtual para exibir produtos com pedidos diretos via WhatsApp.",
+    shortDesc: "Uma vitrine online dos seus produtos, onde o cliente vê tudo e já manda o pedido direto no WhatsApp.",
+    idealFor: "Comércios que vendem produtos físicos e querem parar de mandar catálogo em foto solta",
     features: [
-      "Catálogo organizado com fotos em alta definição",
-      "Filtros inteligentes por categoria e busca",
-      "Botão de orçamento ou compra em 1 clique",
-      "Painel simples para atualizar preços e estoque"
+      "Fotos organizadas dos produtos, bem apresentadas",
+      "Cliente filtra e busca o que quer ver mais rápido",
+      "Um clique já manda o pedido pro seu WhatsApp",
+      "Você mesmo atualiza preço e o que está disponível"
     ]
   },
   {
@@ -91,12 +105,13 @@ export const SERVICES = [
     title: "Sistema Web / Automação",
     tag: "Ágil",
     iconName: "Cpu",
-    shortDesc: "Aplicações sob medida que digitalizam suas operações manuais e economizam horas da sua rotina.",
+    shortDesc: "Uma ferramenta feita sob medida pra tirar do papel (ou da sua cabeça) tarefas repetitivas do dia a dia.",
+    idealFor: "Negócios que já cresceram e estão perdendo tempo com processos manuais e planilhas soltas",
     features: [
-      "Painéis de gestão de processos internos",
-      "Automação de mensagens e notificações",
-      "Integração com APIs, bancos de dados e bots",
-      "Relatórios e dashboards operacionais sob medida"
+      "Painel único pra acompanhar tudo que acontece",
+      "Mensagens e avisos automáticos, sem você lembrar",
+      "Conecta com outras ferramentas que você já usa",
+      "Relatórios prontos, sem precisar montar na mão"
     ]
   }
 ];
@@ -196,6 +211,42 @@ export const WORK_STEPS = [
   }
 ];
 
+export const CHANGE_TIERS = [
+  {
+    id: "basica",
+    title: "Mudança Básica",
+    desc: "Ideal para pequenos ajustes no conteúdo que já existe no site.",
+    examples: [
+      "Trocar um texto ou frase",
+      "Substituir uma imagem ou foto",
+      "Atualizar um número, endereço ou contato",
+      "Corrigir uma informação desatualizada"
+    ]
+  },
+  {
+    id: "intermediaria",
+    title: "Mudança Intermediária",
+    desc: "Para quando você quer reorganizar ou ampliar o que já existe.",
+    examples: [
+      "Adicionar ou remover uma seção do site",
+      "Reorganizar a ordem dos conteúdos na página",
+      "Ajustar cores, estilo ou visual de uma parte inteira",
+      "Adicionar novos itens em uma lista (ex: mais um serviço, projeto ou produto)"
+    ]
+  },
+  {
+    id: "completa",
+    title: "Mudança Completa",
+    desc: "Para quando o site precisa de algo que ele ainda não tem.",
+    examples: [
+      "Criar uma funcionalidade nova (formulário, área de login, etc)",
+      "Integrar o site com outro sistema ou ferramenta",
+      "Criar uma página inteira do zero",
+      "Desenvolver algo sob medida para uma necessidade específica"
+    ]
+  }
+];
+
 export const BENEFITS = [
   {
     icon: "Clock",
@@ -215,6 +266,6 @@ export const BENEFITS = [
   {
     icon: "Zap",
     title: "Processos Otimizados",
-    desc: "Elimine perguntas repetitivas, centralize seu catálogo e economize o tempo precioso da sua equipe."
+    desc: "Cliente já chega sabendo preço, horário e forma de contato — sem te encher de pergunta repetida no WhatsApp."
   }
 ];

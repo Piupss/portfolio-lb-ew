@@ -62,14 +62,19 @@ export default function Navbar({ onOpenContact }) {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
             className="group flex items-center gap-2.5 text-decoration-none"
-            aria-label="LB & EW Home"
+            aria-label="DevAiFlow Home"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#F27A1A] to-[#d66a16] text-white shadow-md shadow-[#F27A1A]/30 transition-transform duration-300 group-hover:scale-105">
+            <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#22D3EE] to-[#0EA5E9] text-white shadow-md shadow-[#22D3EE]/30 transition-transform duration-300 group-hover:scale-105">
               <Code2 className="h-5 w-5 text-white" />
+              <img
+                src="/logo.png"
+                alt="DevAiFlow"
+                className="absolute -bottom-1.5 -left-1.5 h-5 w-5 rounded-full border-2 border-[#22D3EE] object-cover shadow-md"
+              />
             </div>
             <div className="flex flex-col">
-              <span className="font-display text-xl font-extrabold tracking-tight text-[#F27A1A] transition-colors group-hover:text-[#FF9B4D]">
-                LB & EW
+              <span className="font-display text-xl font-extrabold tracking-tight text-[#22D3EE] transition-colors group-hover:text-[#67E8F9]">
+                DevAiFlow
               </span>
               <span className="text-[10px] font-medium tracking-wider uppercase text-white/50">
                 Dev Web · Nerópolis
@@ -96,7 +101,7 @@ export default function Navbar({ onOpenContact }) {
             <button
               id="navbar-contact-cta-btn"
               onClick={() => onOpenContact('Navbar')}
-              className="group relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-[#F27A1A] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#F27A1A]/25 transition-all duration-300 hover:bg-[#d66a16] hover:shadow-[#F27A1A]/40 active:scale-95"
+              className="group relative inline-flex items-center gap-2 overflow-hidden rounded-xl bg-[#7C3AED] px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#7C3AED]/25 transition-all duration-300 hover:bg-[#6D28D9] hover:shadow-[#7C3AED]/40 active:scale-95"
             >
               <MessageSquare className="h-4 w-4 transition-transform group-hover:rotate-12" />
               <span>Fale Conosco</span>
@@ -109,8 +114,8 @@ export default function Navbar({ onOpenContact }) {
             <button
               id="mobile-menu-toggle-btn"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label={mobileMenuOpen ? 'Fechar menu' : 'Abrir menu'}
-              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#161616] text-white/80 transition-colors hover:border-[#F27A1A] hover:text-white"
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-[#161616] text-white/80 transition-colors hover:border-[#22D3EE] hover:text-white"
+
             >
               {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -135,7 +140,7 @@ export default function Navbar({ onOpenContact }) {
                   key={link.label}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.href)}
-                  className="block rounded-xl px-4 py-2.5 text-base font-medium text-white/80 transition-colors hover:bg-white/5 hover:text-[#F27A1A]"
+                  className="block rounded-xl px-4 py-2.5 text-base font-medium text-white/80 transition-colors hover:bg-white/5 hover:text-[#22D3EE]"
                 >
                   {link.label}
                 </a>
@@ -147,7 +152,7 @@ export default function Navbar({ onOpenContact }) {
                     setMobileMenuOpen(false);
                     onOpenContact('Menu Mobile');
                   }}
-                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#F27A1A] py-3 text-center text-sm font-semibold text-white shadow-md shadow-[#F27A1A]/30 transition-colors hover:bg-[#d66a16]"
+                  className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#7C3AED] py-3 text-center text-sm font-semibold text-white shadow-md shadow-[#7C3AED]/30 transition-colors hover:bg-[#6D28D9]"
                 >
                   <MessageSquare className="h-4 w-4" />
                   <span>Fale Conosco</span>

@@ -44,14 +44,14 @@ export default function WhyInvest({ onOpenContact }) {
             transition={{ duration: 0.6 }}
             className="lg:col-span-6 flex flex-col justify-center"
           >
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#F27A1A]/10 border border-[#F27A1A]/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#F27A1A] w-fit">
-              <Sparkles className="h-3.5 w-3.5 text-[#F27A1A]" />
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#22D3EE]/10 border border-[#22D3EE]/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#22D3EE] w-fit">
+              <Sparkles className="h-3.5 w-3.5 text-[#22D3EE]" />
               Oportunidade Digital
             </div>
 
             <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
               O seu cliente procura por você no Google. <br className="hidden sm:inline" />
-              <span className="text-[#F27A1A]">O que ele encontra?</span>
+              <span className="text-[#22D3EE]">O que ele encontra?</span>
             </h2>
 
             <p className="mt-5 text-base sm:text-lg text-white/70 leading-relaxed">
@@ -65,13 +65,13 @@ export default function WhyInvest({ onOpenContact }) {
             {/* Micro Highlights */}
             <div className="mt-6 space-y-3">
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="h-5 w-5 text-[#F27A1A] shrink-0 mt-0.5" />
+                <CheckCircle2 className="h-5 w-5 text-[#22D3EE] shrink-0 mt-0.5" />
                 <span className="text-sm sm:text-base text-white/80 font-medium">
                   <strong className="text-white">+80% dos consumidores</strong> pesquisam na internet antes de contratar um serviço local.
                 </span>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle2 className="h-5 w-5 text-[#F27A1A] shrink-0 mt-0.5" />
+                <CheckCircle2 className="h-5 w-5 text-[#22D3EE] shrink-0 mt-0.5" />
                 <span className="text-sm sm:text-base text-white/80 font-medium">
                   Seus concorrentes já estão se posicionando. Garanta sua fatia de mercado.
                 </span>
@@ -117,12 +117,12 @@ export default function WhyInvest({ onOpenContact }) {
                       key={item.title}
                       variants={itemVariants}
                       id={`benefit-card-${index + 1}`}
-                      className="group rounded-2xl border border-white/5 bg-[#181818] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#F27A1A]/40 hover:bg-[#1e1e1e] hover:shadow-lg hover:shadow-black/40"
+                      className="group rounded-2xl border border-white/5 bg-[#181818] p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#22D3EE]/40 hover:bg-[#1e1e1e] hover:shadow-lg hover:shadow-black/40"
                     >
-                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#141414] text-[#F27A1A] shadow-sm border border-white/10 transition-colors group-hover:bg-[#F27A1A] group-hover:text-white group-hover:border-[#F27A1A]">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#141414] text-[#22D3EE] shadow-sm border border-white/10 transition-colors group-hover:bg-[#22D3EE] group-hover:text-white group-hover:border-[#22D3EE]">
                         <Icon className="h-5 w-5" />
                       </div>
-                      <h4 className="mt-4 font-display text-base font-bold text-white group-hover:text-[#F27A1A] transition-colors">
+                      <h4 className="mt-4 font-display text-base font-bold text-white group-hover:text-[#22D3EE] transition-colors">
                         {item.title}
                       </h4>
                       <p className="mt-1.5 text-xs sm:text-sm text-white/60 leading-relaxed">

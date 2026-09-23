@@ -51,13 +51,13 @@ export default function Services({ onOpenContact }) {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#F27A1A]">
+          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#22D3EE]">
             <Sparkles className="h-3.5 w-3.5" />
             O que construímos
           </div>
           
           <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
-            Soluções sob medida para o seu <span className="text-[#F27A1A]">crescimento</span>
+            Soluções sob medida para o seu <span className="text-[#22D3EE]">crescimento</span>
           </h2>
           
           <p className="mt-4 text-base sm:text-lg text-white/60">
@@ -78,12 +78,12 @@ export default function Services({ onOpenContact }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
-                className="group relative flex flex-col justify-between rounded-2xl border border-white/10 bg-[#121212] p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F27A1A]/70 hover:bg-[#161616] hover:shadow-2xl hover:shadow-[#F27A1A]/10"
+                className="group relative flex flex-col justify-between rounded-2xl border border-white/10 bg-[#121212] p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/70 hover:bg-[#161616] hover:shadow-2xl hover:shadow-[#22D3EE]/10"
               >
                 <div>
                   {/* Top Row: Icon & Tag */}
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/[0.04] text-[#F27A1A] border border-white/10 transition-all duration-300 group-hover:scale-105 group-hover:border-[#F27A1A]/50 group-hover:bg-[#F27A1A] group-hover:text-white">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white/[0.04] text-[#22D3EE] border border-white/10 transition-all duration-300 group-hover:scale-105 group-hover:border-[#22D3EE]/50 group-hover:bg-[#22D3EE] group-hover:text-white">
                       <Icon className="h-6 w-6" />
                     </div>
                     {service.tag && (
@@ -94,7 +94,7 @@ export default function Services({ onOpenContact }) {
                   </div>
 
                   {/* Title & Description */}
-                  <h3 className="mt-5 font-display text-xl font-bold text-white group-hover:text-[#F27A1A] transition-colors">
+                  <h3 className="mt-5 font-display text-xl font-bold text-white group-hover:text-[#22D3EE] transition-colors">
                     {service.title}
                   </h3>
                   
@@ -102,11 +102,22 @@ export default function Services({ onOpenContact }) {
                     {service.shortDesc}
                   </p>
 
+                  {service.idealFor && (
+                    <div className="mt-4 rounded-lg bg-[#22D3EE]/5 border border-[#22D3EE]/20 px-3 py-2">
+                      <span className="text-[10px] font-semibold uppercase tracking-wider text-[#22D3EE]">
+                        Indicado para
+                      </span>
+                      <p className="mt-0.5 text-xs text-white/70 leading-relaxed">
+                        {service.idealFor}
+                      </p>
+                    </div>
+                  )}
+
                   {/* Feature Checklist */}
                   <div className="mt-6 space-y-2.5 border-t border-white/10 pt-5">
                     {service.features.map((feat, idx) => (
                       <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-white/80">
-                        <Check className="h-4 w-4 text-[#F27A1A] shrink-0 mt-0.5" />
+                        <Check className="h-4 w-4 text-[#22D3EE] shrink-0 mt-0.5" />
                         <span>{feat}</span>
                       </div>
                     ))}
@@ -117,7 +128,7 @@ export default function Services({ onOpenContact }) {
                 <div className="mt-8 pt-4">
                   <button
                     onClick={() => onOpenContact(`Serviço: ${service.title}`)}
-                    className="w-full flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] py-3 text-sm font-semibold text-white/90 transition-all duration-200 group-hover:border-[#F27A1A] group-hover:bg-[#F27A1A] group-hover:text-white group-hover:shadow-md"
+                    className="w-full flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] py-3 text-sm font-semibold text-white/90 transition-all duration-200 group-hover:border-[#22D3EE] group-hover:bg-[#22D3EE] group-hover:text-white group-hover:shadow-md" 
                   >
                     <span>Solicitar Orçamento</span>
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -134,7 +145,7 @@ export default function Services({ onOpenContact }) {
             Precisa de uma funcionalidade específica ou integração não listada?{' '}
             <button
               onClick={() => onOpenContact('Projeto Personalizado')}
-              className="text-[#F27A1A] font-semibold underline underline-offset-4 hover:text-[#FF9B4D] transition-colors"
+              className="text-[#22D3EE] font-semibold underline underline-offset-4 hover:text-[#67E8F9] transition-colors"
             >
               Fale diretamente conosco e desenhamos sua ideia.
             </button>
