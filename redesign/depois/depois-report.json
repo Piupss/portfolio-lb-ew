@@ -1,0 +1,250 @@
+{
+ "desktop": {
+  "logs": [],
+  "info": {
+   "hOverflow": false,
+   "scrollW": 1432,
+   "h1": [
+    "H1: Seu negócio merece uma presença digital à altura.",
+    "H2: O seu cliente procura por você no Google. O que ele encontra?",
+    "H2: Soluções sob medida para o seu crescimento",
+    "H2: Projetos recentes e sistemas reais",
+    "H2: Como tiramos sua ideia do papel",
+    "H2: Suporte contínuo e evolução constante",
+    "H2: A dupla por trás da DevAiFlow",
+    "H2: Pronto para levar seu negócio para o próximo nível?"
+   ],
+   "links": [
+    {
+     "t": "DevAiFlow\nDEV WEB · NERÓPOLIS",
+     "href": "#topo"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    },
+    {
+     "t": "Ver Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Baixe o documento de orçamento",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Chamar Lucas no Instagram Direct",
+     "href": "https://ig.me/m/lucas_gbs_"
+    },
+    {
+     "t": "@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Chamar Eric no Instagram Direct",
+     "href": "https://ig.me/m/eric.oliveira09"
+    },
+    {
+     "t": "Baixar Documento de Serviços",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "Lucas Berlanda\n@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Eric Wessel\n@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Suporte e Manutenção",
+     "href": "#manutencao"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    }
+   ],
+   "buttons": [
+    "Fale Conosco",
+    "Abrir menu",
+    "Solicitar Orçamento",
+    "Falar com a gente",
+    "Site Institucional com Blog e Área Restr",
+    "Aplicativo Financeiro Web\nFinanças & Das",
+    "App de Delivery e Retirada\nE-Commerce & ",
+    "Rede Social de Compartilhamento\nPlatafor",
+    "Agente Autônomo de Marketing Digital\nInt",
+    "Solicitar Orçamento",
+    "Iniciar Conversa Sem Compromisso",
+    "Saiba mais",
+    "Saiba mais",
+    "fale com a gente",
+    "Ver Opções de Contato",
+    "Abrir opções de contato →",
+    "Voltar ao topo"
+   ],
+   "imgsNoAlt": 0,
+   "guil": false,
+   "favicon": true,
+   "smallText": 0
+  },
+  "height": 9354,
+  "missingAnchors": [],
+  "statuses": {
+   "/orcamento-lb-ew.pdf": 200
+  },
+  "guilhermeNoModal": false
+ },
+ "mobile": {
+  "logs": [],
+  "info": {
+   "hOverflow": false,
+   "scrollW": 390,
+   "h1": [
+    "H1: Seu negócio merece uma presença digital à altura.",
+    "H2: O seu cliente procura por você no Google. O que ele encontra?",
+    "H2: Soluções sob medida para o seu crescimento",
+    "H2: Projetos recentes e sistemas reais",
+    "H2: Como tiramos sua ideia do papel",
+    "H2: Suporte contínuo e evolução constante",
+    "H2: A dupla por trás da DevAiFlow",
+    "H2: Pronto para levar seu negócio para o próximo nível?"
+   ],
+   "links": [
+    {
+     "t": "DevAiFlow\nDEV WEB · NERÓPOLIS",
+     "href": "#topo"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    },
+    {
+     "t": "Ver Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Baixe o documento de orçamento",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Chamar Lucas no Instagram Direct",
+     "href": "https://ig.me/m/lucas_gbs_"
+    },
+    {
+     "t": "@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Chamar Eric no Instagram Direct",
+     "href": "https://ig.me/m/eric.oliveira09"
+    },
+    {
+     "t": "Baixar Documento de Serviços",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "Lucas Berlanda\n@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Eric Wessel\n@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Suporte e Manutenção",
+     "href": "#manutencao"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    }
+   ],
+   "buttons": [
+    "Fale Conosco",
+    "Abrir menu",
+    "Solicitar Orçamento",
+    "Falar com a gente",
+    "Site Institucional com Blog e Área Restr",
+    "Aplicativo Financeiro Web\nFinanças & Das",
+    "App de Delivery e Retirada\nE-Commerce & ",
+    "Rede Social de Compartilhamento\nPlatafor",
+    "Agente Autônomo de Marketing Digital\nInt",
+    "Solicitar Orçamento",
+    "Iniciar Conversa Sem Compromisso",
+    "Saiba mais",
+    "Saiba mais",
+    "fale com a gente",
+    "Ver Opções de Contato",
+    "Abrir opções de contato →",
+    "Voltar ao topo"
+   ],
+   "imgsNoAlt": 0,
+   "guil": false,
+   "favicon": true,
+   "smallText": 0
+  },
+  "height": 16312,
+  "missingAnchors": [],
+  "statuses": {
+   "/orcamento-lb-ew.pdf": 200
+  },
+  "guilhermeNoModal": false
+ }
+}

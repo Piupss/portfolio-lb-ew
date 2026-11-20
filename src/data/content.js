@@ -1,4 +1,4 @@
-// Central data store for LB & EW portfolio website
+// Central data store for the DevAiFlow portfolio website
 export const DEVELOPERS = {
   lucas: {
     name: "Lucas Berlanda",
@@ -6,7 +6,8 @@ export const DEVELOPERS = {
     instagram: "@lucas_gbs_",
     instagramUrl: "https://instagram.com/lucas_gbs_",
     directUrl: "https://ig.me/m/lucas_gbs_",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    initials: "LB",
+    avatar: "/avatar-lucas.png",
     bio: "Especialista em desenvolvimento de aplicações completas, arquitetura web e implantação de soluções digitais de alto impacto para empresas e profissionais."
   },
   eric: {
@@ -15,17 +16,9 @@ export const DEVELOPERS = {
     instagram: "@eric.oliveira09",
     instagramUrl: "https://instagram.com/eric.oliveira09",
     directUrl: "https://ig.me/m/eric.oliveira09",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    initials: "EW",
+    avatar: null,
     bio: "Especialista em engenharia de software, automações inteligentes, integrações de APIs e implantação de sistemas sob medida para otimização de negócios."
-  },
-  guilherme: {
-    name: "Guilherme",
-    role: "Desenvolvedor & Especialista em Implantação de Sistemas",
-    instagram: "@guilherme",
-    instagramUrl: "https://instagram.com/guilherme",
-    directUrl: "https://ig.me/m/guilherme",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
-    bio: "Especialista em desenvolvimento web e soluções digitais sob medida para empresas e profissionais."
   }
 };
 
@@ -122,7 +115,8 @@ export const PROJECTS = [
     category: "Corporativo & Gestão",
     title: "Site Institucional com Blog e Área Restrita",
     description: "Plataforma corporativa robusta desenvolvida para empresa de consultoria, com autenticação segura de associados, painel administrativo sob medida e gerenciamento dinâmico de artigos e publicações.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
+    image: null, // print real em /public/projetos/<arquivo>.png (Playwright) quando houver URL no ar
+    url: null,
     tags: ["React", "Autenticação", "Blog Dinâmico", "Painel Admin", "SEO Avançado"],
     highlights: [
       "Área de membros restrita com proteção de rotas",
@@ -135,7 +129,8 @@ export const PROJECTS = [
     category: "Finanças & Dashboard",
     title: "Aplicativo Financeiro Web",
     description: "Sistema analítico de controle financeiro empresarial com dashboards em tempo real, projeção de fluxo de caixa, classificação automática de despesas e exportação de relatórios gerenciais.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
+    image: null, // print real em /public/projetos/<arquivo>.png (Playwright) quando houver URL no ar
+    url: null,
     tags: ["React", "Firebase", "Dashboard Analítico", "Tempo Real", "Segurança"],
     highlights: [
       "Gráficos interativos de receitas e custos",
@@ -148,7 +143,8 @@ export const PROJECTS = [
     category: "E-Commerce & Food Service",
     title: "App de Delivery e Retirada",
     description: "Solução completa para pedidos locais com catálogo digital de pratos, cálculo de entrega por bairro, pagamento instantâneo via PIX com conciliação automática e bot no WhatsApp para status do pedido.",
-    image: "https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=1000&q=80",
+    image: null, // print real em /public/projetos/<arquivo>.png (Playwright) quando houver URL no ar
+    url: null,
     tags: ["React", "Node.js", "Prisma", "WhatsApp Bot", "PIX Automático"],
     highlights: [
       "Geração de QR Code PIX em tempo real",
@@ -161,7 +157,8 @@ export const PROJECTS = [
     category: "Plataforma Social & Comunidade",
     title: "Rede Social de Compartilhamento",
     description: "Plataforma comunitária moderna com perfis públicos customizáveis, sistema de assinaturas e conteúdos exclusivos, suporte internacional a múltiplos idiomas (i18n PT/EN) e alternância de temas claro/escuro.",
-    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80",
+    image: null, // print real em /public/projetos/<arquivo>.png (Playwright) quando houver URL no ar
+    url: null,
     tags: ["React", "TypeScript", "Firebase", "i18n Multi-idioma", "Dark Mode"],
     highlights: [
       "Interface fluida com micro-animações",
@@ -174,12 +171,12 @@ export const PROJECTS = [
     category: "Inteligência Artificial & Automação",
     title: "Agente Autônomo de Marketing Digital",
     description: "Sistema inteligente para automação de rotinas de marketing no Instagram, com geração de copys e sugestões visuais por Inteligência Artificial e fluxo de aprovação em 1 toque via Telegram.",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80",
+    image: null, // print real em /public/projetos/<arquivo>.png (Playwright) quando houver URL no ar
+    url: null,
     tags: ["n8n", "Inteligência Artificial", "Instagram API", "Telegram Bot", "Automação"],
     highlights: [
       "Pipeline de geração e agendamento de posts",
-      "Bot no Telegram para aprovação antes de publicar",
-      "Economia de até 15 horas semanais de operação"
+      "Bot no Telegram para aprovação antes de publicar"
     ]
   }
 ];
@@ -204,6 +201,7 @@ export const WORK_STEPS = [
     desc: "Criamos a aplicação com tecnologias de ponta, velocidade de carregamento superior e design sob medida, enviando prévias para validação constante."
   },
   {
+    // [CONFIRMAR] "relatórios mensais de desempenho" só fica se o Lucas confirmar que é entregue de verdade
     number: "04",
     title: "Entrega & Suporte",
     subtitle: "Publicação & Acompanhamento",
@@ -269,3 +267,44 @@ export const BENEFITS = [
     desc: "Cliente já chega sabendo preço, horário e forma de contato — sem te encher de pergunta repetida no WhatsApp."
   }
 ];
+
+// Manutenção: planos e relatório mensal
+export const MAINTENANCE_PLANS = [
+  {
+    id: "basica",
+    title: "Manutenção Básica",
+    badge: "Essencial e seguro",
+    desc: "Ideal para quem deseja manter a estabilidade, segurança e funcionamento perfeito do site sem dor de cabeça.",
+    features: [
+      "Corrigimos rapidamente qualquer problema que aparecer no site",
+      "Guardamos uma cópia de segurança do seu site, pra nunca perder nada",
+      "Ficamos de olho pra garantir que o site não saia do ar",
+      "Suporte direto por mensagem e WhatsApp"
+    ]
+  },
+  {
+    id: "continua",
+    title: "Manutenção Contínua",
+    badge: "Recomendado",
+    recommended: true,
+    desc: "Acompanhamento proativo completo para empresas que desejam expandir conteúdos, lançar novidades e ter consultoria técnica ativa.",
+    features: [
+      "Tudo incluído no plano de Manutenção Básica",
+      "Todo mês você tem um tempo reservado pra pedir ajustes ou páginas novas",
+      // [CONFIRMAR] relatório mensal: só fica se o Lucas confirmar que é entregue de verdade
+      "Todo mês te mostramos quantas pessoas visitaram seu site e o que mais chamou atenção",
+      "Suporte prioritário com atendimento emergencial",
+      "A gente sugere mudanças pra transformar mais visitantes em clientes"
+    ]
+  }
+];
+
+export const REPORT_HIGHLIGHT = {
+  title: "Diferencial: relatórios mensais de uso",
+  // [CONFIRMAR] relatório mensal: só fica se o Lucas confirmar que é entregue de verdade
+  desc: "Você recebe periodicamente um resumo executivo com total de visitantes, páginas mais acessadas, horários de pico e dicas práticas para otimizar suas vendas. Você nunca fica no escuro."
+};
+
+// Print real de um projeto no ar para o mockup do hero (ex.: "/projetos/hero.png").
+// Gerado com Playwright a partir da URL do projeto. null = mockup neutro.
+export const HERO_SHOT = null;

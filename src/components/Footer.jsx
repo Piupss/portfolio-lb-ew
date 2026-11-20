@@ -1,181 +1,60 @@
 import React from 'react';
-import { Instagram, ArrowUp, Code2, Heart, MapPin } from 'lucide-react';
+import { Code2, ArrowUp } from 'lucide-react';
+import { Container, scrollToId } from './ui.jsx';
 import { DEVELOPERS } from '../data/content.js';
 
+const LINKS = [
+  ['Serviços', '#servicos'],
+  ['Projetos', '#projetos'],
+  ['Como Funciona', '#como-funciona'],
+  ['Suporte e Manutenção', '#manutencao'],
+  ['Sobre Nós', '#sobre-nos'],
+];
+
 export default function Footer({ onOpenContact }) {
-  const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
-    });
-  };
-
-  const currentYear = new Date().getFullYear();
-
+  const year = new Date().getFullYear();
   return (
-    <footer id="main-footer" className="border-t border-white/10 bg-[#070707] text-white/60 py-14">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        
-        {/* Top Footer Row */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-          
-          {/* Brand Info */}
-          <div className="md:col-span-5 flex flex-col justify-between">
-            <div>
-              <div className="flex items-center gap-2.5">
-                <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#22D3EE] text-white shadow-md shadow-[#22D3EE]/30">
-                  <Code2 className="h-5 w-5 text-white" />
-                </div>
-                <span className="font-display text-2xl font-extrabold tracking-tight text-white">
-                  DevAiFlow
-                </span>
-              </div>
-
-              <p className="mt-4 text-sm text-white/60 max-w-sm leading-relaxed">
-                Cartão de apresentação e portfólio digital da dupla Lucas Berlanda e Eric Wessel. Criação de sites, landing pages e sistemas sob medida com design sofisticado e alta conversão.
-              </p>
-
-              <div className="mt-4 flex items-center gap-2 text-xs font-medium text-white/60">
-                <MapPin className="h-4 w-4 text-[#22D3EE] shrink-0" />
-                <span>Nerópolis, GO — Atendendo todo o Brasil</span>
-              </div>
+    <footer id="footer" className="border-t border-line bg-surface pb-8 pt-12 lg:pt-16">
+      <Container>
+        <div className="grid gap-10 lg:grid-cols-[420px_1fr_220px] lg:gap-16">
+          <div className="flex flex-col gap-4">
+            <div className="flex items-center gap-3">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-cyan text-base"><Code2 className="h-5 w-5" aria-hidden="true" /></span>
+              <span className="font-display text-[22px] font-bold text-ink">DevAiFlow</span>
             </div>
+            <p className="text-sm leading-relaxed text-ink-2">
+              Cartão de apresentação e portfólio digital da dupla Lucas Berlanda e Eric Wessel. Criação de sites, landing pages e sistemas sob medida. Nerópolis, GO.
+            </p>
           </div>
 
-          {/* Developers & Instagram Links */}
-          <div className="md:col-span-4">
-            <h4 className="font-display text-sm font-bold uppercase tracking-wider text-white">
-              Desenvolvedores
-            </h4>
-            <div className="mt-4 space-y-3.5">
-              {/* Lucas */}
-              <a
-                href={DEVELOPERS.lucas.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#121212] p-3 transition-colors hover:border-[#22D3EE] hover:bg-[#161616]"
-              >
-                <div>
-                  <div className="text-sm font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
-                    {DEVELOPERS.lucas.name}
-                  </div>
-                  <div className="text-xs text-white/50">
-                    {DEVELOPERS.lucas.role}
-                  </div>
-                </div>
-                <div className="flex items-center gap-1.5 text-xs text-[#22D3EE] font-medium">
-                  <Instagram className="h-4 w-4" />
-                  <span>{DEVELOPERS.lucas.instagram}</span>
-                </div>
+          <div className="flex flex-col gap-3">
+            <h4 className="text-xs font-semibold uppercase tracking-[0.08em] text-ink-3">Desenvolvedores</h4>
+            {[DEVELOPERS.lucas, DEVELOPERS.eric].map((d) => (
+              <a key={d.name} href={d.instagramUrl} target="_blank" rel="noopener noreferrer"
+                className="flex items-center justify-between gap-4 rounded-xl border border-line bg-base p-4 transition-colors hover:border-brand-cyan">
+                <span className="text-[15px] font-semibold text-ink">{d.name}</span>
+                <span className="text-sm text-brand-cyan">{d.instagram}</span>
               </a>
-
-              {/* Eric */}
-              <a
-                href={DEVELOPERS.eric.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#121212] p-3 transition-colors hover:border-[#22D3EE] hover:bg-[#161616]"
-              >
-                <div>
-                  <div className="text-sm font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
-                    {DEVELOPERS.eric.name}
-                  </div>
-                  <div className="text-xs text-white/50">
-                    {DEVELOPERS.eric.role}
-                  </div>
-                </div>
-                <div className="flex items-center gap-1.5 text-xs text-[#22D3EE] font-medium">
-                  <Instagram className="h-4 w-4" />
-                  <span>{DEVELOPERS.eric.instagram}</span>
-                </div>
-              </a>
-
-              {/* Guilherme */}
-              <a
-                href={DEVELOPERS.guilherme.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-between rounded-xl border border-white/10 bg-[#121212] p-3 transition-colors hover:border-[#22D3EE] hover:bg-[#161616]"
-              >
-                <div>
-                  <div className="text-sm font-semibold text-white group-hover:text-[#22D3EE] transition-colors">
-                    {DEVELOPERS.guilherme.name}
-                  </div>
-                  <div className="text-xs text-white/50">
-                    {DEVELOPERS.guilherme.role}
-                  </div>
-                </div>
-                <div className="flex items-center gap-1.5 text-xs text-[#22D3EE] font-medium">
-                  <Instagram className="h-4 w-4" />
-                  <span>{DEVELOPERS.guilherme.instagram}</span>
-                </div>
-              </a>
-            </div>
+            ))}
           </div>
 
-          {/* Quick Links & CTA */}
-          <div className="md:col-span-3">
-            <h4 className="font-display text-sm font-bold uppercase tracking-wider text-white">
-              Navegação
-            </h4>
-            <ul className="mt-4 space-y-2 text-sm">
-              <li>
-                <a href="#servicos" className="transition-colors hover:text-[#22D3EE]">
-                  Serviços
-                </a>
-              </li>
-              <li>
-                <a href="#projetos" className="transition-colors hover:text-[#22D3EE]">
-                  Projetos / Portfólio
-                </a>
-              </li>
-              <li>
-                <a href="#como-funciona" className="transition-colors hover:text-[#22D3EE]">
-                  Como Funciona
-                </a>
-              </li>
-              <li>
-                <a href="#manutencao" className="transition-colors hover:text-[#22D3EE]">
-                  Suporte & Manutenção
-                </a>
-              </li>
-              <li>
-                <a href="#sobre-nos" className="transition-colors hover:text-[#22D3EE]">
-                  Sobre Nós
-                </a>
-              </li>
-            </ul>
-
-            <button
-              onClick={() => onOpenContact('Footer')}
-              className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-[#22D3EE] hover:underline"
-            >
-              <span>Abrir Opções de Contato</span>
-              <span>→</span>
-            </button>
-          </div>
-
+          <nav aria-label="Rodapé" className="flex flex-col gap-3">
+            <h4 className="text-xs font-semibold uppercase tracking-[0.08em] text-ink-3">Navegação</h4>
+            {LINKS.map(([l, h]) => (
+              <a key={h} href={h} onClick={(e) => scrollToId(e, h)} className="text-[15px] text-ink-2 transition-colors hover:text-brand-cyan">{l}</a>
+            ))}
+            <button onClick={() => onOpenContact('Footer')} className="w-fit text-[15px] font-semibold text-brand-cyan hover:underline">Abrir opções de contato →</button>
+          </nav>
         </div>
 
-        {/* Bottom Footer Row */}
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
-          <div>
-            © {currentYear} <strong className="text-white">DevAiFlow</strong>. Todos os direitos reservados.
-          </div>
-
-          <div className="flex items-center gap-6">
-            <span>Desenvolvimento Web sob medida</span>
-            <button
-              onClick={scrollToTop}
-              aria-label="Voltar ao topo"
-              className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-[#121212] text-white/70 transition-colors hover:border-[#22D3EE] hover:text-white"
-            >
-              <ArrowUp className="h-4 w-4" />
-            </button>
-          </div>
+        <div className="mt-12 flex items-center justify-between gap-4 border-t border-line pt-6 text-[13px] text-ink-3">
+          <p>© {year} <strong className="font-semibold text-ink">DevAiFlow</strong>. Todos os direitos reservados.</p>
+          <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} aria-label="Voltar ao topo"
+            className="flex h-10 w-10 items-center justify-center rounded-xl border border-line text-ink-2 hover:border-brand-cyan hover:text-ink">
+            <ArrowUp className="h-4 w-4" />
+          </button>
         </div>
-
-      </div>
+      </Container>
     </footer>
   );
 }

@@ -1,0 +1,262 @@
+{
+ "desktop": {
+  "logs": [
+   "error: Failed to load resource: the server responded with a status of 404 (Not Found) http://localhost:3000/favicon.ico"
+  ],
+  "info": {
+   "hOverflow": false,
+   "scrollW": 1440,
+   "h1": [
+    "H1: Seu negócio merece uma presença digital  à altura.",
+    "H2: O seu cliente procura por você no Google. O que ele encontra?",
+    "H2: Soluções sob medida para o seu crescimento",
+    "H2: Projetos recentes e sistemas reais",
+    "H2: Como tiramos sua ideia do papel",
+    "H2: Suporte contínuo e evolução constante",
+    "H2: A dupla por trás da DevAiFlow",
+    "H2: Pronto para levar seu negócio para o próximo nível?"
+   ],
+   "links": [
+    {
+     "t": "DevAiFlow\nDEV WEB · NERÓPOLIS",
+     "href": "#"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    },
+    {
+     "t": "Ver Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Chamar Lucas no Instagram Direct",
+     "href": "https://ig.me/m/lucas_gbs_"
+    },
+    {
+     "t": "@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Chamar Eric no Instagram Direct",
+     "href": "https://ig.me/m/eric.oliveira09"
+    },
+    {
+     "t": "@guilherme",
+     "href": "https://instagram.com/guilherme"
+    },
+    {
+     "t": "Chamar Guilherme no Instagram Direct",
+     "href": "https://ig.me/m/guilherme"
+    },
+    {
+     "t": "Baixar Documento de Serviços",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "Lucas Berlanda\nDesenvolvedor & Especiali",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Eric Wessel\nDesenvolvedor & Especialista",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Guilherme\nDesenvolvedor & Especialista e",
+     "href": "https://instagram.com/guilherme"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos / Portfólio",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Suporte & Manutenção",
+     "href": "#manutencao"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    }
+   ],
+   "buttons": [
+    "Fale Conosco",
+    "(icon)",
+    "Solicitar Orçamento",
+    "Construir Minha Presença Digital",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Fale diretamente conosco e desenhamos su",
+    "Quero um Projeto Semelhante para Minha E",
+    "Iniciar Conversa Sem Compromisso",
+    "Saiba Mais sobre a Manutenção Básica",
+    "Saiba Mais sobre a Manutenção Contínua",
+    "Baixe o documento de orçamento ou fale c",
+    "Ver Opções de Contato",
+    "Abrir Opções de Contato\n→",
+    "Voltar ao topo"
+   ],
+   "imgsNoAlt": 0,
+   "guil": true,
+   "favicon": false,
+   "smallText": 11
+  },
+  "height": 10636
+ },
+ "mobile": {
+  "logs": [],
+  "info": {
+   "hOverflow": false,
+   "scrollW": 390,
+   "h1": [
+    "H1: Seu negócio merece uma presença digital  à altura.",
+    "H2: O seu cliente procura por você no Google. O que ele encontra?",
+    "H2: Soluções sob medida para o seu crescimento",
+    "H2: Projetos recentes e sistemas reais",
+    "H2: Como tiramos sua ideia do papel",
+    "H2: Suporte contínuo e evolução constante",
+    "H2: A dupla por trás da DevAiFlow",
+    "H2: Pronto para levar seu negócio para o próximo nível?"
+   ],
+   "links": [
+    {
+     "t": "DevAiFlow\nDEV WEB · NERÓPOLIS",
+     "href": "#"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    },
+    {
+     "t": "Ver Projetos",
+     "href": "#projetos"
+    },
+    {
+     "t": "@lucas_gbs_",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Chamar Lucas no Instagram Direct",
+     "href": "https://ig.me/m/lucas_gbs_"
+    },
+    {
+     "t": "@eric.oliveira09",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Chamar Eric no Instagram Direct",
+     "href": "https://ig.me/m/eric.oliveira09"
+    },
+    {
+     "t": "@guilherme",
+     "href": "https://instagram.com/guilherme"
+    },
+    {
+     "t": "Chamar Guilherme no Instagram Direct",
+     "href": "https://ig.me/m/guilherme"
+    },
+    {
+     "t": "Baixar Documento de Serviços",
+     "href": "/orcamento-lb-ew.pdf"
+    },
+    {
+     "t": "Lucas Berlanda\nDesenvolvedor & Especiali",
+     "href": "https://instagram.com/lucas_gbs_"
+    },
+    {
+     "t": "Eric Wessel\nDesenvolvedor & Especialista",
+     "href": "https://instagram.com/eric.oliveira09"
+    },
+    {
+     "t": "Guilherme\nDesenvolvedor & Especialista e",
+     "href": "https://instagram.com/guilherme"
+    },
+    {
+     "t": "Serviços",
+     "href": "#servicos"
+    },
+    {
+     "t": "Projetos / Portfólio",
+     "href": "#projetos"
+    },
+    {
+     "t": "Como Funciona",
+     "href": "#como-funciona"
+    },
+    {
+     "t": "Suporte & Manutenção",
+     "href": "#manutencao"
+    },
+    {
+     "t": "Sobre Nós",
+     "href": "#sobre-nos"
+    }
+   ],
+   "buttons": [
+    "Fale Conosco",
+    "(icon)",
+    "Solicitar Orçamento",
+    "Construir Minha Presença Digital",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Solicitar Orçamento",
+    "Fale diretamente conosco e desenhamos su",
+    "Quero um Projeto Semelhante para Minha E",
+    "Iniciar Conversa Sem Compromisso",
+    "Saiba Mais sobre a Manutenção Básica",
+    "Saiba Mais sobre a Manutenção Contínua",
+    "Baixe o documento de orçamento ou fale c",
+    "Ver Opções de Contato",
+    "Abrir Opções de Contato\n→",
+    "Voltar ao topo"
+   ],
+   "imgsNoAlt": 0,
+   "guil": true,
+   "favicon": false,
+   "smallText": 11
+  },
+  "height": 19812
+ }
+}
