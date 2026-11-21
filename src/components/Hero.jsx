@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { MapPin, Check } from 'lucide-react';
 import { Pill, Button, scrollToId } from './ui.jsx';
+import { AnimatedGridPattern } from './magicui/animated-grid-pattern.tsx';
 import { HERO_SHOT } from '../data/content.js';
 
 const PROOFS = [
@@ -48,6 +49,10 @@ export default function Hero({ onOpenContact }) {
     <section id="hero" className="relative overflow-hidden bg-base pb-16 pt-32 lg:pb-[120px] lg:pt-44">
       <div aria-hidden="true" className="pointer-events-none absolute -left-24 -top-32 h-[360px] w-[360px] rounded-full bg-brand-violet/35 blur-[140px] lg:left-20 lg:h-[520px] lg:w-[620px]" />
       <div aria-hidden="true" className="pointer-events-none absolute -right-20 top-10 h-[260px] w-[300px] rounded-full bg-brand-cyan/20 blur-[140px] lg:right-0 lg:top-20 lg:h-[360px] lg:w-[560px]" />
+
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden md:block [mask-image:radial-gradient(ellipse_70%_60%_at_50%_35%,#000,transparent)]">
+        <AnimatedGridPattern width={48} height={48} numSquares={12} maxOpacity={0.18} duration={5} className="fill-brand-cyan/30 stroke-line/60" />
+      </div>
 
       <div className="relative mx-auto max-w-[1200px] px-5 sm:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">

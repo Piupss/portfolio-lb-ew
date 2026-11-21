@@ -1,5 +1,5 @@
 import React from 'react';
-import { Section, SectionHeader, Card, Button, Reveal } from './ui.jsx';
+import { Section, SectionHeader, Card, Button, Reveal, ContextPhoto } from './ui.jsx';
 import { SERVICES } from '../data/content.js';
 
 export default function Services({ onOpenContact }) {
@@ -8,7 +8,10 @@ export default function Services({ onOpenContact }) {
       <SectionHeader label="O que construímos" title="Soluções sob medida para o seu crescimento" highlight="sob medida">
         Cada projeto é planejado e programado do zero para atender a necessidade exata do seu negócio, sem limitações de plataformas prontas.
       </SectionHeader>
-      <div className="mt-12 grid gap-6 md:grid-cols-2 lg:mt-14 lg:grid-cols-3">
+      <Reveal className="mt-12 overflow-hidden rounded-[24px] border border-line aspect-[16/10] sm:aspect-[3/1] lg:mt-14">
+        <ContextPhoto name="servicos" w={1280} h={963} alt="Atendente trabalhando atrás do balcão de um comércio local" imgClassName="object-[50%_35%]" />
+      </Reveal>
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {SERVICES.map((s, i) => (
           <Reveal key={s.id} delay={(i % 3) * 0.06} className="flex">
             <Card id={`service-${s.id}`} className="flex w-full flex-col gap-4">

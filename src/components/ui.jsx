@@ -87,6 +87,16 @@ export function Reveal({ children, delay = 0, className = '' }) {
   );
 }
 
+export function ContextPhoto({ name, alt, w, h, className = '', imgClassName = '', priority = false }) {
+  const base = '/images/contexto/' + name;
+  return (
+    <picture>
+      <source media="(max-width: 640px)" srcSet={`${base}-mobile.webp`} />
+      <img src={`${base}.webp`} alt={alt} width={w} height={h} loading={priority ? 'eager' : 'lazy'} decoding="async" className={`h-full w-full object-cover ${imgClassName} ${className}`} />
+    </picture>
+  );
+}
+
 export function scrollToId(e, href, offset = 72) {
   e.preventDefault();
   const el = document.querySelector(href);

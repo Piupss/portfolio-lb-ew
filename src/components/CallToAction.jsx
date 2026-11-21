@@ -1,12 +1,18 @@
 import React from 'react';
 import { Check, Download } from 'lucide-react';
-import { Container, Pill, Button, Highlight } from './ui.jsx';
+import { BorderBeam } from './magicui/border-beam.tsx';
+import { Container, Pill, Button, Highlight, ContextPhoto } from './ui.jsx';
 
 export default function CallToAction({ onOpenContact }) {
   return (
     <section id="contato" className="bg-base pb-16 pt-4 lg:pb-[120px] lg:pt-10">
       <Container>
-        <div className="flex flex-col items-center gap-6 rounded-[32px] border border-brand-violet bg-brand-violet-dim px-6 py-14 text-center sm:px-12 lg:gap-7 lg:py-20">
+        <div className="relative isolate flex flex-col items-center gap-6 overflow-hidden rounded-[32px] border border-brand-violet bg-brand-violet-dim px-6 py-14 text-center sm:px-12 lg:gap-7 lg:py-20">
+          <div className="absolute inset-0 -z-10">
+            <ContextPhoto name="contato" w={1280} h={853} alt="Mão anotando ideias em um caderno sobre a mesa, durante uma conversa de trabalho" />
+            <div className="absolute inset-0 bg-base/85" />
+          </div>
+          <BorderBeam size={220} duration={9} borderWidth={2} colorFrom="#22D3EE" colorTo="#7C3AED" />
           <Pill>Inicie hoje mesmo</Pill>
           <h2 className="max-w-3xl font-display text-[30px] font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-[52px]">
             <Highlight text="Pronto para levar seu negócio para o próximo nível?" highlight="próximo nível" />
